@@ -1,4 +1,14 @@
 <h1>button sample</h1>
+
+
+<h3>command:</h3>
+
+*  `button "one"`
+*  `button "two"` 
+*  `button "three"` 
+*  `button "four"`
+* result: 
+
 <p align="center">
   <a href="https://github.com/k-five/badge-for-git/blob/master/button/fill/01/one.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/fill/01/one.svg" />
@@ -14,6 +24,15 @@
   </a>
 </p>
 <br>
+
+<h3>command:</h3>
+
+*  `button "(one"`
+*  `button "two"` 
+*  `button "three"` 
+*  `button "four)"`
+* result: 
+
 
 <p align="center">
   <a href="https://github.com/k-five/badge-for-git/blob/master/button/fill/02/one.svg">
@@ -31,6 +50,15 @@
 </p>
 <br>
 
+
+<h3>command:</h3>
+
+*  `button "(one)"`
+*  `button "(two)"` 
+*  `button "(three)"` 
+*  `button "(four)"`
+* result: 
+
 <p align="center">
   <a href="https://github.com/k-five/badge-for-git/blob/master/button/fill/03/one.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/fill/03/one.svg" />
@@ -47,6 +75,14 @@
 </p>
 <br>
 
+<h3>command:</h3>
+
+*  `button "<one"`
+*  `button "two"` 
+*  `button "three"` 
+*  `button "four>"`
+* result: 
+
 <p align="center">
   <a href="https://github.com/k-five/badge-for-git/blob/master/button/fill/04/one.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/fill/04/one.svg" />
@@ -62,6 +98,14 @@
   </a>
 </p>
 <br>
+
+<h3>command:</h3>
+
+*  `button "<one>"`
+*  `button "<two>"` 
+*  `button "<three>"` 
+*  `button "<four>"`
+* result: 
 
 <p align="center">
   <a href="https://github.com/k-five/badge-for-git/blob/master/button/fill/05/one.svg">
