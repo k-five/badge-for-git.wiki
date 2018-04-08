@@ -304,37 +304,81 @@
 
 <h1 id="line" >line sample</h1>
 
-<p align="center" >
-  <img src="https://github.com/k-five/badge-for-git/blob/master/line/1.650.svg" />
-</p>
+<h3>command:</h3>
 
-<p align="center" >
-  <img src="https://github.com/k-five/badge-for-git/blob/master/line/2.650.svg" />
-</p>
+*  `FS=10` | set the font-size to 10 | default is 15 | it will be applied to others
+*  `line 1 650` | style 1, length 650
+* result: 
+<img src="https://github.com/k-five/badge-for-git/blob/master/line/1.650.svg" />
+<br>
+<br>
+<br>
+<br>
 
-<p align="center" >
-  <img src="https://github.com/k-five/badge-for-git/blob/master/line/3.650.svg" />
-</p>
+*  `line 2 650` | style 2, length 650
+* result: 
+<img src="https://github.com/k-five/badge-for-git/blob/master/line/2.650.svg" />
+<br>
+<br>
+<br>
+<br>
 
-<p align="center" >
-  <img src="https://github.com/k-five/badge-for-git/blob/master/line/4.650.svg" />
-</p>
+*  `line 3 650` | style 3, length 650
+* result: 
+<img src="https://github.com/k-five/badge-for-git/blob/master/line/3.650.svg" />
+<br>
+<br>
+<br>
+<br>
 
-<p align="center" >
-  <img src="https://github.com/k-five/badge-for-git/blob/master/line/5.650.svg" />
-</p>
+*  `line 4 650` | style 4, length 650
+* result: 
+<img src="https://github.com/k-five/badge-for-git/blob/master/line/4.650.svg" />
+<br>
+<br>
+<br>
+<br>
 
+*  `line 5 650` | style 5, length 650
+* result: 
+<img src="https://github.com/k-five/badge-for-git/blob/master/line/5.650.svg" />
+<br>
+<br>
+<br>
+<br>
 
+*  `DLM=5` | set the delimiter to 5 | it will be applied to others
+*  `line 3 500` | style 3, length 500
+* result: 
+<img src="https://github.com/k-five/badge-for-git/blob/master/line/9.500.5.F80.svg" />
+<br>
+<br>
+<br>
+<br>
 
-<p align="center" >
-  <img src="https://github.com/k-five/badge-for-git/blob/master/line/6.500.5.svg" />
-</p>
-<p align="center" >
-  <img src="https://github.com/k-five/badge-for-git/blob/master/line/7.500.5.svg" />
-</p>
-<p align="center" >
-  <img src="https://github.com/k-five/badge-for-git/blob/master/line/8.500.5.F80.svg" />
-</p>
+*  `line 3 500` | style 3, length 500
+* result: 
+<img src="https://github.com/k-five/badge-for-git/blob/master/line/6.500.5.svg" />
+
+<br>
+<br>
+<br>
+<br>
+
+*  `line 4 500` | style 4, length 500
+* result: 
+
+ <img src="https://github.com/k-five/badge-for-git/blob/master/line/7.500.5.svg" />
+<br>
+<br>
+<br>
+<br>
+
+*  `line 5 500` | style 5, length 500
+* result: 
+ <img src="https://github.com/k-five/badge-for-git/blob/master/line/8.500.5.F80.svg" />
+<br>
+<br>
 
 <br>
 
