@@ -1,1 +1,1 @@
-footer 
+<p id=bottom">badge-for-git copyright &copy; Shakiba 2017 -- MIT license</p>
