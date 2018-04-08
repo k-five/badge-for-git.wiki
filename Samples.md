@@ -3,7 +3,7 @@
 <a href="https://github.com/k-five/badge-for-git">
 <img src="https://github.com/k-five/badge-for-git/blob/master/button/me.svg" />
 </a>
-<a href="https://k-five.github.io/k-five/badge-for-git">
+<a href="https://k-five.github.io/badge-for-git/">
 <img src="https://github.com/k-five/badge-for-git/blob/master/button/create.svg" />
 </a>
 <a href="#badge">
@@ -276,7 +276,7 @@
 <a href="#button">
 <img src="https://github.com/k-five/badge-for-git/blob/master/button/button.svg" />
 </a>
-<a href="https://k-five.github.io/k-five/badge-for-git">
+<a href="https://k-five.github.io/badge-for-git/">
 <img src="https://github.com/k-five/badge-for-git/blob/master/button/create.svg" />
 </a>
 <a href="#line">
@@ -300,7 +300,7 @@
 <a href="#badge">
 <img src="https://github.com/k-five/badge-for-git/blob/master/button/badge.svg" />
 </a>
-<a href="https://k-five.github.io/k-five/badge-for-git">
+<a href="https://k-five.github.io/badge-for-git/">
 <img src="https://github.com/k-five/badge-for-git/blob/master/button/create.svg" />
 </a>
 <a href="#bottom">
@@ -406,7 +406,7 @@
 
 <p  align="center" >
 <a href="https://github.com/k-five/badge-for-git">
-<img src="https://github.com/k-five/badge-for-git/blob/master/button/me.svg" />
+<img src="https://github.com/k-five/badge-for-git/blob/master/button/create.left.side.svg" />
 </a>
 <a href="#button">
 <img src="https://github.com/k-five/badge-for-git/blob/master/button/button.svg" />
