@@ -28,18 +28,10 @@
 * result: 
 
 <p align="center">
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/fill/01/one.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/fill/01/one.svg" />
-  </a>
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/fill/01/two.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/fill/01/two.svg" />
-  </a>
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/fill/01/three.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/fill/01/three.svg" />
-  </a>
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/fill/01/four.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/fill/01/four.svg" />
-  </a>
 </p>
 <br>
 
@@ -53,18 +45,10 @@
 
 
 <p align="center">
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/fill/02/one.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/fill/02/one.svg" />
-  </a>
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/fill/01/two.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/fill/01/two.svg" />
-  </a>
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/fill/01/three.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/fill/01/three.svg" />
-  </a>
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/fill/02/four.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/fill/02/four.svg" />
-  </a>
 </p>
 <br>
 
@@ -78,16 +62,9 @@
 * result: 
 
 <p align="center">
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/fill/03/one.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/fill/03/one.svg" />
-  </a>
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/fill/03/two.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/fill/03/two.svg" />
-  </a>
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/fill/03/three.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/fill/03/three.svg" />
-  </a>
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/fill/03/four.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/fill/03/four.svg" />
   </a>
 </p>
@@ -102,18 +79,10 @@
 * result: 
 
 <p align="center">
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/fill/04/one.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/fill/04/one.svg" />
-  </a>
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/fill/01/two.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/fill/01/two.svg" />
-  </a>
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/fill/01/three.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/fill/01/three.svg" />
-  </a>
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/fill/04/four.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/fill/04/four.svg" />
-  </a>
 </p>
 <br>
 
@@ -126,18 +95,10 @@
 * result: 
 
 <p align="center">
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/fill/05/one.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/fill/05/one.svg" />
-  </a>
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/fill/05/two.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/fill/05/two.svg" />
-  </a>
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/fill/05/three.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/fill/05/three.svg" />
-  </a>
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/fill/05/four.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/fill/05/four.svg" />
-  </a>
 </p>
 <br>
 
@@ -154,18 +115,10 @@
 * result: 
 
 <p align="center">
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/none/01/one.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/none/01/one.svg" />
-  </a>
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/none/01/two.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/none/01/two.svg" />
-  </a>
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/none/01/three.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/none/01/three.svg" />
-  </a>
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/none/01/four.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/none/01/four.svg" />
-  </a>
 </p>
 <br>
 
@@ -178,18 +131,10 @@
 * result: 
 
 <p align="center">
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/none/02/one.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/none/02/one.svg" />
-  </a>
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/none/01/two.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/none/01/two.svg" />
-  </a>
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/none/01/three.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/none/01/three.svg" />
-  </a>
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/none/02/four.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/none/02/four.svg" />
-  </a>
 </p>
 <br>
 
@@ -202,18 +147,10 @@
 * result: 
 
 <p align="center">
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/none/03/one.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/none/03/one.svg" />
-  </a>
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/none/03/two.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/none/03/two.svg" />
-  </a>
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/none/03/three.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/none/03/three.svg" />
-  </a>
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/none/03/four.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/none/03/four.svg" />
-  </a>
 </p>
 <br>
 
@@ -226,18 +163,10 @@
 * result: 
 
 <p align="center">
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/none/04/one.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/none/04/one.svg" />
-  </a>
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/none/01/two.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/none/01/two.svg" />
-  </a>
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/none/01/three.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/none/01/three.svg" />
-  </a>
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/none/04/four.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/none/04/four.svg" />
-  </a>
 </p>
 <br>
 
@@ -250,18 +179,10 @@
 * result: 
 
 <p align="center">
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/none/05/one.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/none/05/one.svg" />
-  </a>
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/none/05/two.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/none/05/two.svg" />
-  </a>
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/none/05/three.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/none/05/three.svg" />
-  </a>
-  <a href="https://github.com/k-five/badge-for-git/blob/master/button/none/05/four.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/none/05/four.svg" />
-  </a>
 </p>
 <br>
 
