@@ -1,4 +1,4 @@
-<br>
+<h1 align="center" id="button" >button sample</h1>
 <p id="top" align="center" >
 <a href="https://github.com/k-five/badge-for-git">
 <img src="https://github.com/k-five/badge-for-git/blob/master/button/me.svg" />
@@ -17,7 +17,7 @@
 </p>
 <br>
 
-<h1 id="button" >button sample</h1>
+
 
 <h3>command:</h3>
 
@@ -265,6 +265,10 @@
 </p>
 <br>
 
+<hr>
+
+
+<h1 align="center" id="badge" >badge sample</h1>
 <p align="center" >
 <a href="https://github.com/k-five/badge-for-git">
 <img src="https://github.com/k-five/badge-for-git/blob/master/button/me.svg" />
@@ -283,8 +287,9 @@
 </p>
 <br>
 
-<h1 id="badge" >badge sample</h1>
 
+<hr>
+<h1 align="center" id="line" >line sample</h1>
 <p  align="center" >
 <a href="https://github.com/k-five/badge-for-git">
 <img src="https://github.com/k-five/badge-for-git/blob/master/button/me.svg" />
@@ -298,11 +303,10 @@
 <a href="https://k-five.github.io/k-five/badge-for-git">
 <img src="https://github.com/k-five/badge-for-git/blob/master/button/create.svg" />
 </a>
-<a href="#top">
-<img src="https://github.com/k-five/badge-for-git/blob/master/button/top.svg" />
+<a href="#bottom">
+<img src="https://github.com/k-five/badge-for-git/blob/master/button/bottom.svg" />
 </p>
 
-<h1 id="line" >line sample</h1>
 
 <h3>command:</h3>
 
@@ -393,11 +397,28 @@
 *  `line 5 500 #F80`  | style 5, length 500 and fill will be #F80
 * result: 
  <img src="https://github.com/k-five/badge-for-git/blob/master/line/8.500.5.F80.svg" />
+
+
+<br>
+<br>
 <br>
 <br>
 
-<br>
-
-
+<p  align="center" >
+<a href="https://github.com/k-five/badge-for-git">
+<img src="https://github.com/k-five/badge-for-git/blob/master/button/me.svg" />
+</a>
+<a href="#button">
+<img src="https://github.com/k-five/badge-for-git/blob/master/button/button.svg" />
+</a>
+<a href="#badge">
+<img src="https://github.com/k-five/badge-for-git/blob/master/button/badge.svg" />
+</a>
+<a href="#line">
+<img src="https://github.com/k-five/badge-for-git/blob/master/button/line.svg" />
+</a>
+<a href="#top">
+<img src="https://github.com/k-five/badge-for-git/blob/master/button/top.svg" />
+</p>
 
 <h1 id="bottom"></h1>
