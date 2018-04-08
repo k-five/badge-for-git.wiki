@@ -1,5 +1,27 @@
-<h1>button sample</h1>
+<br>
+<p align="center" >
+<a href="https://github.com/k-five/badge-for-git">
+<img src="https://github.com/k-five/badge-for-git/blob/master/button/me.svg" />
+</a>
+<a href="https://k-five.github.io/k-five/badge-for-git">
+<img src="https://github.com/k-five/badge-for-git/blob/master/button/create.svg" />
+</a>
+<a href="#button">
+<img src="https://github.com/k-five/badge-for-git/blob/master/button/button.svg" />
+</a>
+<a href="#badge">
+<img src="https://github.com/k-five/badge-for-git/blob/master/button/badge.svg" />
+</a>
+<a href="#line">
+<img src="https://github.com/k-five/badge-for-git/blob/master/button/line.svg" />
+</a>
+<a href="#bottom">
+<img src="https://github.com/k-five/badge-for-git/blob/master/button/bottom.svg" />
+</p>
+<br>
+<br>
 
+<h1 id="button" >button sample</h1>
 
 <h3>command:</h3>
 
@@ -248,6 +270,6 @@
 <br>
 
 
-<h1>badge sample</h1>
+<h1 id="badge" >badge sample</h1>
 
-<h1>line sample</h1>
+<h1 id="line" >line sample</h1>
