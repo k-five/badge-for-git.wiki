@@ -272,7 +272,7 @@
 
 <br>
 
-<p id="bottom" align="center" >
+<p  align="center" >
 <a href="https://github.com/k-five/badge-for-git">
 <img src="https://github.com/k-five/badge-for-git/blob/master/button/me.svg" />
 </a>
@@ -288,3 +288,4 @@
 <a href="#top">
 <img src="https://github.com/k-five/badge-for-git/blob/master/button/top.svg" />
 </p>
+<h1 id="bottom"></h1>
