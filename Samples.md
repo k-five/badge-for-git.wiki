@@ -327,7 +327,7 @@
 
 <h3>command:</h3>
 
-*  `line 3 650` | style 3, length 650
+*  `line 3 650` | style 3, length 650 | <strong>it is not the same as style 1, it accepts delimiter</strong>
 * result: 
 <img src="https://github.com/k-five/badge-for-git/blob/master/line/3.650.svg" />
 <br>
@@ -358,7 +358,7 @@
 <h3>command:</h3>
 
 *  `DLM=5` | set the delimiter to 5 | it will be applied to others
-*  `line 3 500` | style 3, length 500
+*  `line 3 500 #F80` | style 3, length 500 and fill will be #F80
 * result: 
 <img src="https://github.com/k-five/badge-for-git/blob/master/line/9.500.5.F80.svg" />
 <br>
@@ -368,7 +368,7 @@
 
 <h3>command:</h3>
 
-*  `line 5 500 #F80 ` | style 3, length 500 and fill will be #F80
+*  `line 5 500 #CB0000` | style 3, length 500 and fill will be #CB0000
 * result: 
 <img src="https://github.com/k-five/badge-for-git/blob/master/line/6.500.5.svg" />
 
@@ -379,7 +379,7 @@
 
 <h3>command:</h3>
 
-*  `line 4 500 #CB0000` | style 4, length 500 and fill be #CB0000
+*  `line 4 500` | style 4, length 500
 * result: 
 
 <img src="https://github.com/k-five/badge-for-git/blob/master/line/7.500.5.svg" />
