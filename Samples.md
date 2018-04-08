@@ -304,6 +304,38 @@
 
 <h1 id="line" >line sample</h1>
 
+<p align="center" >
+  <img src="https://github.com/k-five/badge-for-git/blob/master/line/1.650.svg" />
+</p>
+
+<p align="center" >
+  <img src="https://github.com/k-five/badge-for-git/blob/master/line/2.650.svg" />
+</p>
+
+<p align="center" >
+  <img src="https://github.com/k-five/badge-for-git/blob/master/line/3.650.svg" />
+</p>
+
+<p align="center" >
+  <img src="https://github.com/k-five/badge-for-git/blob/master/line/4.650.svg" />
+</p>
+
+<p align="center" >
+  <img src="https://github.com/k-five/badge-for-git/blob/master/line/5.650.svg" />
+</p>
+
+
+
+<p align="center" >
+  <img src="https://github.com/k-five/badge-for-git/blob/master/line/6.500.5.svg" />
+</p>
+<p align="center" >
+  <img src="https://github.com/k-five/badge-for-git/blob/master/line/7.500.5.svg" />
+</p>
+<p align="center" >
+  <img src="https://github.com/k-five/badge-for-git/blob/master/line/8.500.5.F80.svg" />
+</p>
+
 <br>
 
 
