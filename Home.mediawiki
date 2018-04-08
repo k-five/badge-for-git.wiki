@@ -1,5 +1,14 @@
 <h1>button sample</h1>
+<p align="center">
+  <img src="https://github.com/k-five/tmp/blob/master/s31.svg" />
+  <img src="https://github.com/k-five/tmp/blob/master/js/s32.svg" />
+  <img src="https://github.com/k-five/tmp/blob/master/js/s33.svg" />
+  <img src="https://github.com/k-five/tmp/blob/master/js/s34.svg" />
+</p>
 
+<br>
+<br>
+<br>
 <h1>badge sample</h1>
 
 <h1>line sample</h1>
