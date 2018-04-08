@@ -284,6 +284,6 @@
 <a href="#badge">
 <img src="https://github.com/k-five/badge-for-git/blob/master/button/badge.svg" />
 </a>
-<a href="#bottom">
+<a href="#top">
 <img src="https://github.com/k-five/badge-for-git/blob/master/button/top.svg" />
 </p>
