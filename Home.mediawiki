@@ -63,6 +63,21 @@
 </p>
 <br>
 
+<p align="center">
+  <a href="https://github.com/k-five/badge-for-git/blob/master/button/fill/05/one.svg">
+  <img src="https://github.com/k-five/badge-for-git/blob/master/button/fill/05/one.svg" />
+  </a>
+  <a href="https://github.com/k-five/badge-for-git/blob/master/button/fill/05/two.svg">
+  <img src="https://github.com/k-five/badge-for-git/blob/master/button/fill/05/two.svg" />
+  </a>
+  <a href="https://github.com/k-five/badge-for-git/blob/master/button/fill/05/three.svg">
+  <img src="https://github.com/k-five/badge-for-git/blob/master/button/fill/05/three.svg" />
+  </a>
+  <a href="https://github.com/k-five/badge-for-git/blob/master/button/fill/05/four.svg">
+  <img src="https://github.com/k-five/badge-for-git/blob/master/button/fill/05/four.svg" />
+  </a>
+</p>
+<br>
 
 
 
