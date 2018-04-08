@@ -125,6 +125,15 @@
 
 <hr>
 <br>
+<h3>command:</h3>
+
+*  `TC=#000` | set the text-fill to black
+*  `BSW=3` | set the button-stroke-width to 3
+*  `button "(one" none` | here none means no fill and will be applied to others
+*  `button "two"` 
+*  `button "three"` 
+*  `button "four)"`
+* result: 
 
 <p align="center">
   <a href="https://github.com/k-five/badge-for-git/blob/master/button/none/01/one.svg">
@@ -142,6 +151,14 @@
 </p>
 <br>
 
+<h3>command:</h3>
+
+*  `button "(one"`
+*  `button "two"` 
+*  `button "three"` 
+*  `button "four)"`
+* result: 
+
 <p align="center">
   <a href="https://github.com/k-five/badge-for-git/blob/master/button/none/02/one.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/none/02/one.svg" />
@@ -157,6 +174,14 @@
   </a>
 </p>
 <br>
+
+<h3>command:</h3>
+
+*  `button "(one)"`
+*  `button "(two)"` 
+*  `button "(three)"` 
+*  `button "(four)"`
+* result: 
 
 <p align="center">
   <a href="https://github.com/k-five/badge-for-git/blob/master/button/none/03/one.svg">
@@ -174,6 +199,14 @@
 </p>
 <br>
 
+<h3>command:</h3>
+
+*  `button "<one"`
+*  `button "two"` 
+*  `button "three"` 
+*  `button "four>"`
+* result: 
+
 <p align="center">
   <a href="https://github.com/k-five/badge-for-git/blob/master/button/none/04/one.svg">
   <img src="https://github.com/k-five/badge-for-git/blob/master/button/none/04/one.svg" />
@@ -189,6 +222,14 @@
   </a>
 </p>
 <br>
+
+<h3>command:</h3>
+
+*  `button "<one>"`
+*  `button "<two>"` 
+*  `button "<three>"` 
+*  `button "<four>"`
+* result: 
 
 <p align="center">
   <a href="https://github.com/k-five/badge-for-git/blob/master/button/none/05/one.svg">
